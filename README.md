@@ -31,7 +31,6 @@ The system successfully identified core segments, such as:
 
 ### Cluster Visualization (PCA)
 *(Note: Please upload your PCA plot to an 'images' folder and link it here)*
-![Customer Clusters PCA](images/pca_clusters.png)
 
 ## 💻 Tech Stack
 *   **Core:** Python
